@@ -3,7 +3,7 @@
 ### dnsClient.py: <br>
 dnsClient.py is the main program file. To send a DNS request, run this program file in the following format:
 
-python dnsClient.py [-t | --timeout value] [-r | --retries value] [-p | --port value] [-mx | -ns] @a.b.c.d domain
+"python dnsClient.py [-t | --timeout value] [-r | --retries value] [-p | --port value] [-mx | -ns] @a.b.c.d domain"
 
 Timeout: <br>
 An integer representing the max time in seconds for which the socket is allowed to wait for a response before resending the query packet.
